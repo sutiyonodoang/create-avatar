@@ -27,7 +27,7 @@ create-avatar-skill/
 
 1. Unggah folder yang berisi `SKILL.md` ke **Skills Manager** pada platform agen AI Anda.
 2. Ketik `@create-avatar` atau `"create avatar"` di chat, lalu ikuti panduan unggah gambar dan pilihan konfigurasi.
-3. Avatar yang sudah jadi siap langsung dipadukan dengan skill **`vidio-narasi`**.
+3. Avatar yang sudah jadi siap langsung dipadukan dengan skill [**`vidio-narasi`**](https://github.com/sutiyonodoang/gemini-vidio-narasi-skill).
 
 ## Lisensi
 
